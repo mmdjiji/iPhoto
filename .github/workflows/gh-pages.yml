@@ -14,10 +14,7 @@ jobs:
         with:
           persist-credentials: false
       - name: Install and Build 🔧
-        run: |
-          npm install -g pnpm
-          pnpm install
-          npm run build
+        run: bash ci.sh
         env:
           CI: false
       - name: Deploy 🚀

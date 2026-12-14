@@ -1,4 +1,8 @@
-<img src="./assets/logo.svg" alt="iPhoto" width="144">
+<p align="center">
+  <img src="./assets/logo.svg" alt="iPhoto" width="144">
+</p>
+
+<h1 align="center">iPhotos</h1>
 
 **简体中文** | [English](./README.md)
 

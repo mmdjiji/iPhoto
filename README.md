@@ -1,4 +1,8 @@
-<img src="./assets/logo.svg" alt="iPhoto" width="144">
+<p align="center">
+  <img src="./assets/logo.svg" alt="iPhoto" width="144">
+</p>
+
+<h1 align="center">iPhotos</h1>
 
 [简体中文](./README_zh.md) | English
 
@@ -22,7 +26,7 @@ First, click the `Use this template` button on GitHub to create a new repository
     └── IMG_0010.jpg
 ```
 
-### meta.yml Example
+### Example of meta.yml
 
 ```yaml
 version: 1.0                 # Config file version, default 1.0
