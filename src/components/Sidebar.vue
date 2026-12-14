@@ -69,7 +69,6 @@ import utils from "@/js/utils";
 import IconBase from "@/icons/IconBase";
 import IconSideBar from "@/icons/IconSideBar";
 import IconExit from "@/icons/IconExit";
-import { publicPath } from '../../vue.config';
 
 export default {
   name: "Sidebar",

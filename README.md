@@ -1,4 +1,4 @@
-![](./assets/logo.svg)
+<img src="./assets/logo.svg" alt="iPhoto" width="144">
 
 [简体中文](./README_zh.md) | English
 
@@ -8,20 +8,14 @@
 - Supports CI/CD via GitHub Actions
 - Allows setting a password and hint for individual albums
 
-## Preview
-
-![](./assets/preview.png)
-
-![](./assets/need_password.png)
-
 ## Quick Start
 
-First, click the `Use this template` button on GitHub to create a new repository. Set the `publicPath` in `./vue.config.js` and `./src/js/utils.js` to your repository name (the deployment path; set it to `/` or remove the line if you plan to deploy at the root). Then edit the `meta.yml` file and photos in the `album` directory, and push to your repository. GitHub Actions will automatically build and deploy to GitHub Pages.
+First, click the `Use this template` button on GitHub to create a new repository. Edit the `meta.yml` file and photos in the `photos` directory, and push to your repository. GitHub Actions will automatically build and deploy to GitHub Pages. The same build works at the site root or under a subdirectory without changing the configuration.
 
-### Album Directory Structure
+### Photos Directory Structure
 
 ```
-./album
+./photos
 ├── meta.yml          # Album metadata
 └── travel            # Photo directory, corresponds to the album name in meta.yml
     ├── IMG_0001.jpg  # Photo file, filename can be customized

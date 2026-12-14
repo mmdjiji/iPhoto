@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title">
+  <title id="title">iPhoto</title>
+  <defs>
+    <linearGradient id="tile" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#F8FBFF"/>
+      <stop offset=".53" stop-color="#E9F0FF"/>
+      <stop offset="1" stop-color="#DDDFFF"/>
+    </linearGradient>
+    <linearGradient id="photo" x1="0" y1="0" x2=".88" y2="1">
+      <stop stop-color="#FEFBFF"/>
+      <stop offset="1" stop-color="#E6EEFF"/>
+    </linearGradient>
+    <linearGradient id="mountain" x1="0" y1="0" x2=".87" y2="1">
+      <stop stop-color="#48D7E4"/>
+      <stop offset=".54" stop-color="#507EF4"/>
+      <stop offset="1" stop-color="#7950E9"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2=".8" y2="1">
+      <stop stop-color="#FFD488"/>
+      <stop offset="1" stop-color="#FF8D87"/>
+    </linearGradient>
+    <filter id="shadow" x="-.3" y="-.35" width="1.6" height="1.85">
+      <feDropShadow dx="0" dy="13" stdDeviation="15" flood-color="#253880" flood-opacity=".19"/>
+    </filter>
+    <clipPath id="frame">
+      <rect x="135" y="169" width="242" height="181" rx="33"/>
+    </clipPath>
+  </defs>
+  <rect x="16" y="16" width="480" height="480" rx="112" fill="url(#tile)"/>
+  <rect x="18" y="18" width="476" height="476" rx="110" fill="none" stroke="#FFF" stroke-opacity=".8" stroke-width="4"/>
+  <rect x="119" y="137" width="242" height="181" rx="33" transform="rotate(-13 240 228)" fill="#BECFFF" stroke="#F6F8FF" stroke-width="4"/>
+  <rect x="135" y="169" width="242" height="181" rx="33" fill="url(#photo)" filter="url(#shadow)"/>
+  <g clip-path="url(#frame)">
+    <circle cx="307" cy="221" r="25" fill="url(#sun)"/>
+    <path d="M135 315l63-67a18 18 0 0 1 26 0l44 47 24-24a18 18 0 0 1 25 0l60 60v19H135Z" fill="url(#mountain)"/>
+    <path d="M135 330c52 8 86-24 133-35l24-24a18 18 0 0 1 25 0l60 60v19H135Z" fill="#7057ED" fill-opacity=".23"/>
+  </g>
+  <rect x="137" y="171" width="238" height="177" rx="31" fill="none" stroke="#FFF" stroke-opacity=".84" stroke-width="4"/>
+</svg>

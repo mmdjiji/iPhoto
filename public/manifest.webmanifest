@@ -4,8 +4,8 @@
     "display": "standalone",
     "scope": ".",
     "start_url": ".",
-    "name": "iAlbum",
-    "short_name": "iAlbum",
+    "name": "iPhoto",
+    "short_name": "iPhoto",
     "icons": [
         {
             "src": "./icon-192x192.png",

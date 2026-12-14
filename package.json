@@ -1,5 +1,5 @@
 {
-  "name": "ialbum",
+  "name": "iphoto",
   "version": "1.1.0",
   "scripts": {
     "dev": "vue-cli-service serve",
@@ -10,8 +10,6 @@
   },
   "dependencies": {
     "core-js": "^3.6.5",
-    "i-album": "file:",
-    "ialbum": "file:",
     "image-size": "^1.1.1",
     "jpeg-autorotate": "^9.0.0",
     "js-md5": "^0.7.3",

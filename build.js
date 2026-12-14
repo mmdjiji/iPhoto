@@ -6,14 +6,14 @@ const md5 = require('js-md5');
 const sizeOf = require('image-size');
 const sharp = require('sharp');
 
-const ALBUM_PATH = './album';
+const PHOTOS_PATH = './photos';
 const DIST_PATH = './dist/api';
 const PHOTO_PER_PAGE = 50;
 const RECENT_SLICE = 150;
 
 const getMeta = () => {
   try {
-    const yamlFile = fs.readFileSync(`${ALBUM_PATH}/meta.yml`, 'utf8');
+    const yamlFile = fs.readFileSync(`${PHOTOS_PATH}/meta.yml`, 'utf8');
     return yaml.load(yamlFile);
   } catch (error) {
     console.error('Error when reading yaml:', error);
@@ -57,7 +57,7 @@ const main = async () => {
   try {
     fs.rmSync(DIST_PATH, { recursive: true });
   } catch(error) {
-    console.log('Welcome to use iAlbum!');
+    console.log('Welcome to use iPhoto!');
   } finally {
     fs.mkdirSync(DIST_PATH, { recursive: true });
   }
@@ -81,7 +81,7 @@ const main = async () => {
   for(const i of album) {
     fs.mkdirSync(`${DIST_PATH}/${i.name}`);
     if(!i.password) { // 非加密相册
-      fs.cpSync(`${ALBUM_PATH}/${i.name}`, `${DIST_PATH}/${i.name}/raw`, { recursive: true });
+      fs.cpSync(`${PHOTOS_PATH}/${i.name}`, `${DIST_PATH}/${i.name}/raw`, { recursive: true });
       fs.mkdirSync(`${DIST_PATH}/${i.name}/cache`);
       fs.readdirSync(`${DIST_PATH}/${i.name}/raw`).forEach(async j => {
         await compress(`${DIST_PATH}/${i.name}/raw/${j}`, `${DIST_PATH}/${i.name}/cache/${j}`);
@@ -89,7 +89,7 @@ const main = async () => {
       await compress(`${DIST_PATH}/${i.name}/raw/${i.preview}`, `${DIST_PATH}/${i.name}/preview.jpg`);
     } else { // 加密相册
       const md5password = md5(String(i.password));
-      fs.cpSync(`${ALBUM_PATH}/${i.name}`, `${DIST_PATH}/${i.name}/${md5password}`, { recursive: true });
+      fs.cpSync(`${PHOTOS_PATH}/${i.name}`, `${DIST_PATH}/${i.name}/${md5password}`, { recursive: true });
       fs.mkdirSync(`${DIST_PATH}/${i.name}/${md5password}_cache`);
       fs.readdirSync(`${DIST_PATH}/${i.name}/${md5password}`).forEach(async j => {
         await compress(`${DIST_PATH}/${i.name}/${md5password}/${j}`, `${DIST_PATH}/${i.name}/${md5password}_cache/${j}`);

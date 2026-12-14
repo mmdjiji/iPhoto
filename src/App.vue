@@ -34,7 +34,6 @@ export default {
     Sidebar, ContentView, Preview
   },
   data: () => ({
-    activeName: 'ialbum',
     // sidebar ui
     sidebar_shown_on_mobile_mode: false,
     sidebar_shown_on_pc_mode: true,

@@ -1,5 +1,5 @@
 module.exports = {
-    publicPath: '/iAlbum',
+    publicPath: './',
     devServer: {
         proxy: {
             '/api': {

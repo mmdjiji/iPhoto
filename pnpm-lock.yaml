@@ -11,12 +11,6 @@ importers:
       core-js:
         specifier: ^3.6.5
         version: 3.39.0
-      i-album:
-        specifier: 'file:'
-        version: 'ialbum@file:'
-      ialbum:
-        specifier: 'file:'
-        version: 'file:'
       image-size:
         specifier: ^1.1.1
         version: 1.1.1
@@ -2789,9 +2783,6 @@ packages:
   human-signals@1.1.1:
     resolution: {integrity: sha512-SEQu7vl8KjNL2eoGBLF3+wAjpsNfA9XMlXAYj/3EdaNfAlxKthD1xjEQfGOUhllCGGJVNY34bRr6lPINhNjyZw==}
     engines: {node: '>=8.12.0'}
-
-  'ialbum@file:':
-    resolution: {directory: '', type: directory}
 
   iconv-lite@0.4.24:
     resolution: {integrity: sha512-v3MXnZAcvnywkTUEZomIActle7RXXeedOR31wwl7VlyoXO4Qi9arvSenNQWne1TcRwhCL1HwLI21bEqdpj8/rA==}
@@ -8513,16 +8504,6 @@ snapshots:
   https-browserify@1.0.0: {}
 
   human-signals@1.1.1: {}
-
-  'ialbum@file:':
-    dependencies:
-      core-js: 3.39.0
-      image-size: 1.1.1
-      jpeg-autorotate: 9.0.0
-      js-md5: 0.7.3
-      js-yaml: 4.1.0
-      sharp: 0.33.5
-      vue: 2.7.16
 
   iconv-lite@0.4.24:
     dependencies:

@@ -1,4 +1,4 @@
-const publicPath = '/iAlbum';
+const publicPath = (process.env.BASE_URL || './').replace(/\/$/, '');
 
 function parse_args() {
     let _args = {};
