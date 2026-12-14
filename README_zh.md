@@ -2,7 +2,7 @@
   <img src="./assets/logo.svg" alt="iPhoto" width="144">
 </p>
 
-<h1 align="center">iPhotos</h1>
+<h1 align="center">iPhoto</h1>
 
 **简体中文** | [English](./README.md)
 
