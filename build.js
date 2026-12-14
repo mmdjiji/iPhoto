@@ -50,7 +50,7 @@ const splitArray = (array, chunkSize) => {
   return result;
 }
 
-const album = getMeta()?.album || [];
+const photos = getMeta()?.photos ?? [];
 
 const main = async () => {
   // 准备一个干净的temp目录
@@ -65,7 +65,7 @@ const main = async () => {
 
   // 生成meta.json
   const metajson = [];
-  for(const i of album) {
+  for(const i of photos) {
     metajson.push({
       name: i.name,
       friendly_name: i.friendly_name,
@@ -78,7 +78,7 @@ const main = async () => {
   // 创建相册目录
   fs.mkdirSync(`${DIST_PATH}/default`); // 默认相册
   // fs.mkdirSync(`${DIST_PATH}/recent`); // 最近相册
-  for(const i of album) {
+  for(const i of photos) {
     fs.mkdirSync(`${DIST_PATH}/${i.name}`);
     if(!i.password) { // 非加密相册
       fs.cpSync(`${PHOTOS_PATH}/${i.name}`, `${DIST_PATH}/${i.name}/raw`, { recursive: true });
@@ -101,7 +101,7 @@ const main = async () => {
   console.log('Images has been compressed.');
 
   const defaultJson = [];
-  for(const i of album) {
+  for(const i of photos) {
     if(!i.password) { // 非加密相册
       const list = await getFiles(`${DIST_PATH}/${i.name}/raw/`);
       fs.writeFileSync(`${DIST_PATH}/${i.name}/meta.json`, JSON.stringify({ count: list.length }));

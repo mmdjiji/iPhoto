@@ -35,8 +35,7 @@ First, click the `Use this template` button on GitHub to create a new repository
 ### Example of meta.yml
 
 ```yaml
-version: 1.0                 # Config file version, default 1.0
-album:
+photos:
   - name: travel             # Folder name (cannot be `default`)
     friendly_name: Travel    # Folder display name
     preview: IMG_0001.jpg    # Preview image (must be an existing filename)

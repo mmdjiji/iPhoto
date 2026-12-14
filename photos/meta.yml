@@ -1,5 +1,4 @@
-version: 1.0
-album:
+photos:
   - name: cat
     friendly_name: 可爱猫咪
     preview: IMG_0100.jpg
