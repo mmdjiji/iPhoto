@@ -10,13 +10,13 @@
 
 - Fully static, no backend required, easy to deploy, excellent performance
 - Supports CI/CD via GitHub Actions
-- Allows setting a password and hint for individual albums
+- Allows setting a password and hint for individual folders
 
 ## Preview
 
 ![iPhoto gallery in light mode](./assets/preview.png)
 
-![Question prompt for a protected album](./assets/need_password.png)
+![Question prompt for a protected folder](./assets/need_password.png)
 
 ## Quick Start
 
@@ -26,8 +26,8 @@ First, click the `Use this template` button on GitHub to create a new repository
 
 ```
 ./photos
-├── meta.yml          # Album metadata
-└── travel            # Photo directory, corresponds to the album name in meta.yml
+├── meta.yml          # Folder metadata
+└── travel            # Photo folder matching the name in meta.yml
     ├── IMG_0001.jpg  # Photo file, filename can be customized
     └── IMG_0010.jpg
 ```
@@ -37,13 +37,13 @@ First, click the `Use this template` button on GitHub to create a new repository
 ```yaml
 version: 1.0                 # Config file version, default 1.0
 album:
-  - name: travel             # Album folder name (cannot be `default`)
-    friendly_name: Travel    # Album display name
+  - name: travel             # Folder name (cannot be `default`)
+    friendly_name: Travel    # Folder display name
     preview: IMG_0001.jpg    # Preview image (must be an existing filename)
   - name: secret
-    friendly_name: Secret Album
-    password: 2008           # Album password (optional)
-    hint: The year I was born  # Album password hint (optional)
+    friendly_name: Secret Folder
+    password: 2008           # Folder password (optional)
+    hint: The year I was born  # Folder password hint (optional)
     preview: IMG_1010.jpg
 ```
 
