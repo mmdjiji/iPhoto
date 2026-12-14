@@ -14,7 +14,7 @@
 
 ## 预览
 
-![iPhoto 深色模式下的相册首页](./assets/preview.png)
+![iPhoto 浅色模式下的相册首页](./assets/preview.png)
 
 ![密码相册的问答界面](./assets/need_password.png)
 

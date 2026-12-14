@@ -14,7 +14,7 @@
 
 ## Preview
 
-![iPhoto gallery in dark mode](./assets/preview.png)
+![iPhoto gallery in light mode](./assets/preview.png)
 
 ![Question prompt for a protected album](./assets/need_password.png)
 
