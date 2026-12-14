@@ -12,6 +12,12 @@
 - Supports CI/CD via GitHub Actions
 - Allows setting a password and hint for individual albums
 
+## Preview
+
+![iPhoto gallery in dark mode](./assets/preview.png)
+
+![Question prompt for a protected album](./assets/need_password.png)
+
 ## Quick Start
 
 First, click the `Use this template` button on GitHub to create a new repository. Edit the `meta.yml` file and photos in the `photos` directory, and push to your repository. GitHub Actions will automatically build and deploy to GitHub Pages. The same build works at the site root or under a subdirectory without changing the configuration.

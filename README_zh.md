@@ -12,6 +12,12 @@
 - 支持采用 GitHub Actions 进行 CI/CD
 - 可单独为相册设置问题和答案
 
+## 预览
+
+![iPhoto 深色模式下的相册首页](./assets/preview.png)
+
+![密码相册的问答界面](./assets/need_password.png)
+
 ## 快速上手
 
 首先，你需要在 GitHub 上选择 `Use this template` 按钮，然后填写相应信息，创建一个新的仓库。编辑 `photos` 目录中的 `meta.yml` 文件和里面的照片，然后直接提交到仓库，GitHub Actions 会自动构建并部署到 GitHub Pages。同一份构建产物可部署到网站根目录或子目录，无需修改配置。
